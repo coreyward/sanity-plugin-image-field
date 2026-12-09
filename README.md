@@ -41,14 +41,6 @@ npm install sanity-plugin-image-field
 pnpm add sanity-plugin-image-field
 ```
 
-This plugin also requires `@sanity/ui`. If you don't already have it:
-
-```sh
-npm install @sanity/ui
-# or:
-pnpm add @sanity/ui
-```
-
 ## Quick start
 
 The fastest way to get started is using `defineImageField`, which sets up the
